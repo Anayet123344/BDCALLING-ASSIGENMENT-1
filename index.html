@@ -1,21 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/style.css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Libertinus+Keyboard&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-</head>
-<body>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Libertinus+Keyboard&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </head>
+  <body>
     <header>
-        <h1>hello</h1>
+      <div class="flex justify-around bg-[#FFC107] h-11 items-center">
+        <h1 class="text-2xl font-medium md:flex hidden">
+          $10 bonus gift could on click and collect
+        </h1>
+        <h1 class="text-2xl font-medium lg:flex hidden">
+          $10 bonus gift could on click and collect
+        </h1>
+        <h1 class="text-2xl font-medium">
+          $10 bonus gift could on click and collect
+        </h1>
+      </div>
+      <div class="bg-orange-400">
+        <nav
+          class="p-5 bg-white shadow md:flex md:items-center md:justify-between"
+        >
+          <div class="flex justify-between items-center mx-2">
+            <span class="text-2xl font-bold">
+              <img class="h-10 inline" src="/img/img-1.png" alt="" srcset="" />
+              tailwind
+            </span>
 
+            <!-- start  -->
+            <span class="text-3xl cursor-pointer md:hidden block">
+              <ion-icon name="menu-outline" onclick="Menu(this)"></ion-icon>
+            </span>
+          </div>
+          <ul
+            id="nav-menu"
+            class="md:flex md:items-center gap-5 md:z-auto md:static absolute bg-lime-500 w-full left-0 md:w-auto md:opacity-100 opacity-0 top-[-400px] transition-all ease-in duration-500"
+          >
+            <li>
+              <a class="text-xl hover:text-green-400 duration-500" href=""
+                >Home</a
+              >
+            </li>
+            <li>
+              <a class="text-xl hover:text-green-400 duration-500" href=""
+                >Shop</a
+              >
+            </li>
+            <li>
+              <a class="text-xl hover:text-green-400 duration-500" href=""
+                >About Us</a
+              >
+            </li>
+            <li>
+              <a class="text-xl hover:text-green-400 duration-500" href=""
+                >Blogs</a
+              >
+            </li>
+            <li>
+              <a class="text-xl hover:text-green-400 duration-500" href=""
+                >Contact</a
+              >
+            </li>
+          </ul>
+          <button>Log In/Sign Up</button>
+        </nav>
+      </div>
     </header>
-</body>
+
+    <script>
+      function Menu(value) {
+        // console.log(value);
+        const nav_menu = document.getElementById("nav-menu");
+        // console.log(nav_menu);
+
+        if (value.name == "menu-outline") {
+          value.name = "close-outline";
+          nav_menu.classList.add("top-[150px]", "opacity-90");
+        } else {
+          value.name = "menu-outline";
+          nav_menu.classList.remove("top-[150px]");
+        }
+      }
+    </script>
+  </body>
 </html>
