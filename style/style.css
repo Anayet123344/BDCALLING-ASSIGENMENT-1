@@ -19,6 +19,9 @@ body{
     #section-img{
         background-color: #151515;
     }
+    #search-bar{
+        margin-left: 40px;
+    }
 }
 @media screen and (max-width: 1000px){
     #section-img{
