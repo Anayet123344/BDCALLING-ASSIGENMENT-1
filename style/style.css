@@ -8,6 +8,18 @@
 body{
     margin-top: 20px;
 }
+#bg-img{
+    background-image: url(./img/liniyar-3.png);
+    background-repeat: no-repeat;
+
+}
+#google-play-bg{
+    background-image: url(./img/google-play-bg.png);
+    background-repeat: no-repeat;
+}
+
+
+
 @media screen and (max-width: 767px){
     #nav-menu{
         background-color: rgb(192, 119, 67);
