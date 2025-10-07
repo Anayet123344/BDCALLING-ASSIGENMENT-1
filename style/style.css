@@ -22,6 +22,9 @@ body{
     #search-bar{
         margin-left: 40px;
     }
+    #third-section-title{
+        text-align: center;
+    }
 }
 @media screen and (max-width: 1000px){
     #section-img{
